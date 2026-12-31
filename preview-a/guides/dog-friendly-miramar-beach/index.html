@@ -121,20 +121,68 @@ footer h4{color:#fff;font-family:'Playfair Display',Georgia,serif;font-size:18px
  .tab{font-size:11px;padding:10px 12px;left:auto;right:12px}.sticky b{font-size:14px;line-height:1.3}.sticky .btn{white-space:nowrap}.tbar .wrap{gap:10px 18px;font-size:13px}
  .sticky{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:45;background:#fff;box-shadow:0 -6px 20px rgba(0,0,0,.12);padding:10px 14px;gap:10px;align-items:center;justify-content:space-between}
  .sticky b{font-size:15px}.sticky .btn{padding:12px 18px}.has-sticky .tab{bottom:84px}.has-sticky footer{padding-bottom:90px}.sec{padding:48px 0}}
-</style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Dog-Friendly Miramar Beach: A Practical Guide for Visiting Dog Owners", "description": "Bringing your dog to Miramar Beach? The beach rules for visitors, the free county dog park, dog-friendly patios, pet shops and a dog-friendly condo.", "image": "https://guides.greatplacevacations.com/img/maravilla-1.jpg", "datePublished": "2026-12-30", "dateModified": "2026-12-30", "author": {"@type": "Organization", "name": "Great Place Vacations", "url": "https://www.greatplacevacations.com/"}, "publisher": {"@type": "Organization", "name": "Great Place Vacations", "logo": {"@type": "ImageObject", "url": "https://guides.greatplacevacations.com/favicon-192.png"}}, "mainEntityOfPage": "https://guides.greatplacevacations.com/guides/dog-friendly-miramar-beach/"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://guides.greatplacevacations.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://guides.greatplacevacations.com/#guides"}, {"@type": "ListItem", "position": 3, "name": "Dog-Friendly Miramar Beach: A Practical Guide for Visiting Dog Owners", "item": "https://guides.greatplacevacations.com/guides/dog-friendly-miramar-beach/"}]}</script></head><body class="pv"><div class="preview">PREVIEW A · review only · sign-ups here are real and go to Guesty Contacts</div>
+
+/* hero slideshow (home pages: only that home's photos) */
+.slides{position:absolute;inset:0}.slides img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.07);transition:opacity 1.6s ease,transform 8s ease}
+.slides img.on{opacity:1;transform:scale(1)}
+.hero .fromp{display:inline-block;margin-top:14px;font-weight:700;text-shadow:0 1px 8px rgba(0,0,0,.5)}
+/* booking calendar */
+.bookbox{display:grid;grid-template-columns:1fr 340px;gap:26px;align-items:start}
+.cal{background:#fff;border:1px solid #e8e2d6;border-radius:16px;padding:18px;min-height:380px}
+.cal .top{display:flex;align-items:center;justify-content:space-between;margin-bottom:6px}
+.cal .top button{border:1px solid #e8e2d6;background:#fff;border-radius:50%;width:40px;height:40px;font-size:22px;line-height:1;cursor:pointer;color:#1d2b30;display:flex;align-items:center;justify-content:center;padding:0 0 3px}
+.cal .top button:disabled{opacity:.3;cursor:default}.cal .top span{font-size:13px;color:#5d6a6f}
+.cal .months{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.cal .mo h4{text-align:center;font-family:'Playfair Display',Georgia,serif;font-size:19px;margin:0 0 8px}
+.cal .g7{display:grid;grid-template-columns:repeat(7,1fr);gap:3px}
+.cal .wd{font-size:11px;font-weight:700;color:#5d6a6f;text-align:center;padding:4px 0;text-transform:uppercase}
+.cal .d{border:0;background:transparent;border-radius:10px;padding:5px 0;min-height:52px;display:flex;flex-direction:column;align-items:center;justify-content:center;font:700 15px Lato,system-ui,sans-serif;color:#1d2b30;cursor:pointer;line-height:1.2}
+.cal .d small{font-size:11px;font-weight:700;color:#0b6e7a;margin-top:2px}
+.cal .d:hover:not(:disabled){background:#e6f2f2}
+.cal .d:disabled{color:#c9c9c9;cursor:default;text-decoration:line-through;font-weight:500}.cal .d:disabled small{visibility:hidden}
+.cal .d.co{box-shadow:inset 0 0 0 2px #e6f2f2}
+.cal .d.rng{background:#e6f2f2;border-radius:0}
+.cal .d.sel{background:#0b6e7a;color:#fff}.cal .d.sel small{color:#fff}
+.cal .legend{display:flex;gap:18px;flex-wrap:wrap;font-size:13px;color:#5d6a6f;margin-top:14px}
+.sumbox{background:#fff;border:1px solid #e8e2d6;border-radius:16px;padding:22px;position:sticky;top:96px;box-shadow:0 8px 30px rgba(20,30,40,.08)}
+.sumbox h3{margin:0 0 4px;font-size:23px}.sumbox .from{color:#5d6a6f;margin:0 0 12px}.sumbox .from b{color:#1d2b30;font-size:20px}
+.sumbox .row{display:flex;justify-content:space-between;gap:10px;padding:9px 0;border-bottom:1px solid #e8e2d6;font-size:15px}
+.sumbox .row.tot{font-weight:800;font-size:18px;border:0}.sumbox .row small{color:#2e7d4f;font-weight:700}
+.sumbox label{display:flex;justify-content:space-between;align-items:center;font-weight:700;margin:12px 0 4px}
+.sumbox select{font:600 15px Lato,system-ui,sans-serif;padding:8px 10px;border-radius:8px;border:1px solid #e8e2d6;background:#fff}
+.sumbox .btn{width:100%;margin-top:14px}.sumbox .btn[aria-disabled=true]{opacity:.45;pointer-events:none}
+.sumbox .fine{color:#5d6a6f;opacity:1;font-size:13px;margin:10px 0 0}
+.sumbox .clear{background:none;border:0;color:#c9a227;font:700 14px Lato,system-ui,sans-serif;cursor:pointer;padding:0;margin-top:10px}
+/* book page */
+.filt{display:flex;gap:8px;margin:0 0 26px;flex-wrap:wrap}.filt button{border:1px solid #e8e2d6;background:#fff;border-radius:30px;padding:9px 18px;font:700 14px Lato,system-ui,sans-serif;cursor:pointer;color:#1d2b30}
+.filt button.on{background:#0b6e7a;color:#fff;border-color:#0b6e7a}
+.bcard{background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 6px 24px rgba(20,30,40,.08);display:flex;flex-direction:column;transition:opacity .3s}
+.bcard.off{opacity:.6}.car{position:relative}
+.car .track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;aspect-ratio:4/3;scroll-behavior:smooth}.car .track::-webkit-scrollbar{display:none}
+.car img{flex:0 0 100%;width:100%;height:100%;object-fit:cover;scroll-snap-align:start}
+.car button{position:absolute;top:50%;transform:translateY(-50%);border:0;background:rgba(255,255,255,.92);width:38px;height:38px;border-radius:50%;font-size:22px;cursor:pointer;box-shadow:0 2px 10px rgba(0,0,0,.25);color:#1d2b30}
+.car .p{left:10px}.car .n{right:10px}
+.car .loc{position:absolute;top:14px;left:14px;background:rgba(255,255,255,.94);color:#1d2b30;font-size:12px;font-weight:700;padding:5px 10px;border-radius:30px}
+.car .cnt{position:absolute;bottom:12px;right:12px;background:rgba(0,0,0,.55);color:#fff;font-size:12px;font-weight:700;padding:4px 9px;border-radius:20px}
+.bcard .bd{padding:18px 20px 20px;display:flex;flex-direction:column;flex:1}.bcard h3{margin:0 0 6px;font-size:23px}.bcard h3 a{color:#1d2b30;text-decoration:none}
+.bcard p{margin:0 0 10px;color:#5d6a6f}.bcard .price{margin:12px 0 0;color:#5d6a6f;font-size:15px}.bcard .price b{font-size:22px;color:#1d2b30}
+.bcard .avail{font-weight:800;font-size:14px;margin-top:8px;min-height:1px}.bcard .avail.no{color:#a23b2a}.bcard .avail.yes{color:#2e7d4f}
+.bcard .btn{margin-top:auto}.bcard .sp{flex:1;min-height:14px}
+@media(max-width:860px){.bookbox{grid-template-columns:1fr}.cal .months{grid-template-columns:1fr}.sumbox{position:static}.cal .d{min-height:46px;font-size:14px}.cal{padding:12px}}
+</style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Dog-Friendly Miramar Beach: A Practical Guide for Visiting Dog Owners", "description": "Bringing your dog to Miramar Beach? The beach rules for visitors, the free county dog park, dog-friendly patios, pet shops and a dog-friendly condo.", "image": "https://guides.greatplacevacations.com/img/maravilla-1.jpg", "datePublished": "2026-12-31", "dateModified": "2026-12-31", "author": {"@type": "Organization", "name": "Great Place Vacations", "url": "https://www.greatplacevacations.com/"}, "publisher": {"@type": "Organization", "name": "Great Place Vacations", "logo": {"@type": "ImageObject", "url": "https://guides.greatplacevacations.com/favicon-192.png"}}, "mainEntityOfPage": "https://guides.greatplacevacations.com/guides/dog-friendly-miramar-beach/"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://guides.greatplacevacations.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://guides.greatplacevacations.com/#guides"}, {"@type": "ListItem", "position": 3, "name": "Dog-Friendly Miramar Beach: A Practical Guide for Visiting Dog Owners", "item": "https://guides.greatplacevacations.com/guides/dog-friendly-miramar-beach/"}]}</script></head><body class="pv"><div class="preview">PREVIEW A · review only · sign-ups here are real and go to Guesty Contacts</div>
 <header class="hdr" data-float="1"><div class="wrap"><a class="brand" href="/preview-a/"><img src="/favicon-192.png" alt="" width="40" height="40">Great Place Vacations</a>
-<nav class="nav"><a href="/preview-a/#homes">Our homes</a><a href="/preview-a/#reviews">Reviews</a><a href="/preview-a/#guides">Guides</a><a href="/preview-a/#faq">FAQ</a><a class="btn" href="https://www.greatplacevacations.com/">Book now</a></nav></div></header><main><section class="hero" style="min-height:62vh"><img class="poster" src="/img/maravilla-1.jpg" alt=""><div class="in"><div class="wrap">
-<p class="eyebrow" style="color:#fff;text-align:center">Local guide · updated 2026-12-30</p><h1>Dog-Friendly Miramar Beach: A Practical Guide for Visiting Dog Owners</h1></div></div></section><section class="sec"><div class="wrap art"><p class="sub" style="font-size:20px">Bringing your dog to Miramar Beach? The beach rules for visitors, the free county dog park, dog-friendly patios, pet shops and a dog-friendly condo.</p><h2>First, the beach rule</h2><p>This surprises a lot of visitors: <strong>dogs are not allowed on Walton County's public beaches</strong>, and Miramar Beach is in Walton County. Visit South Walton, the county's tourism office, puts it simply: only service dogs and the permitted dogs of property owners are allowed on public beaches. Visitors can't get a permit, so please leave your dog at the condo (or at a park) when you head to the sand.</p><p>The good news: there is still plenty to do with a dog here, and plenty of places to stay that welcome them.</p><h2>Where to stay with your dog</h2><p><a href="/preview-a/stays/maravilla-dog-friendly-gulf-view-condo-miramar-beach/">Maravilla</a> is our dog-friendly condo in Miramar Beach: up to two well-behaved dogs are welcome (a pet fee applies, and we confirm sizes when you book). It sits right across Scenic Gulf Drive from the beach, with a big Gulf-view balcony, two pools and a hot tub for the humans.</p><p>A few house rules make stays easy for everyone: clean up after your dog, keep dogs off the furniture and beds, and crate young dogs when you're out.</p><h2>Where your dog can run</h2><p>The <strong>Walton County Dog Park</strong> (also called Alaqua Unleashed) is at <strong>330 J.D. Miller Road, Santa Rosa Beach</strong>. Admission is free, and it has separate areas for small, large and senior dogs. For questions, the county Recreation Department is at (850) 892-8700.</p><p>South Walton also has more than 200 miles of nature trails across four state parks and the Point Washington State Forest. Pet rules vary by park and by area, so check the park's rules before you go, and bring a leash.</p><h2>Dog-friendly patios</h2><p>Visit South Walton names <strong>Bud &amp; Alley's</strong>, <strong>The Bay</strong> and <strong>The Perfect Pig</strong> as restaurants whose patios typically welcome dogs. Policies change, so call ahead before you go.</p><h2>Pet shops and dog washes</h2><p><strong>Bow Wow Meow Pet Company</strong> in Seagrove has self-service dog washing stations, handy after a sandy, salty day. <strong>Furry Fanatics</strong> in Santa Rosa Beach offers grooming and daycare through partners, useful if you want a day at the beach without the dog.</p><h2>Tips for a happy beach trip with a dog</h2><ul><li>Pavement and parking lots get hot fast in summer; walk early and late.</li><li>Pack water and a bowl for outings.</li><li>Bring your dog's vaccination records in case you need daycare or a groomer.</li><li>Plan beach time in shifts so someone is always with the dog, or book daycare for a beach day.</li></ul><h2>Heading to the mountains instead?</h2><p>Both of our Smoky Mountain cabins welcome dogs with approval: <a href="/preview-a/stays/bear-haven-smoky-mountain-cabin-wears-valley/">Bear Haven</a> and <a href="/preview-a/stays/elk-lodge-wears-valley-cabin-sleeps-10/">Elk Lodge</a>, both in Wears Valley.</p>
+<nav class="nav"><a href="/preview-a/#homes">Our homes</a><a href="/preview-a/#reviews">Reviews</a><a href="/preview-a/#guides">Guides</a><a href="/preview-a/#faq">FAQ</a><a class="btn" href="/preview-a/book/">Book now</a></nav></div></header><main><section class="hero" style="min-height:62vh"><img class="poster" src="/img/maravilla-1.jpg" alt=""><div class="in"><div class="wrap">
+<p class="eyebrow" style="color:#fff;text-align:center">Local guide · updated 2026-12-31</p><h1>Dog-Friendly Miramar Beach: A Practical Guide for Visiting Dog Owners</h1></div></div></section><section class="sec"><div class="wrap art"><p class="sub" style="font-size:20px">Bringing your dog to Miramar Beach? The beach rules for visitors, the free county dog park, dog-friendly patios, pet shops and a dog-friendly condo.</p><h2>First, the beach rule</h2><p>This surprises a lot of visitors: <strong>dogs are not allowed on Walton County's public beaches</strong>, and Miramar Beach is in Walton County. Visit South Walton, the county's tourism office, puts it simply: only service dogs and the permitted dogs of property owners are allowed on public beaches. Visitors can't get a permit, so please leave your dog at the condo (or at a park) when you head to the sand.</p><p>The good news: there is still plenty to do with a dog here, and plenty of places to stay that welcome them.</p><h2>Where to stay with your dog</h2><p><a href="/preview-a/stays/maravilla-dog-friendly-gulf-view-condo-miramar-beach/">Maravilla</a> is our dog-friendly condo in Miramar Beach: up to two well-behaved dogs are welcome (a pet fee applies, and we confirm sizes when you book). It sits right across Scenic Gulf Drive from the beach, with a big Gulf-view balcony, two pools and a hot tub for the humans.</p><p>A few house rules make stays easy for everyone: clean up after your dog, keep dogs off the furniture and beds, and crate young dogs when you're out.</p><h2>Where your dog can run</h2><p>The <strong>Walton County Dog Park</strong> (also called Alaqua Unleashed) is at <strong>330 J.D. Miller Road, Santa Rosa Beach</strong>. Admission is free, and it has separate areas for small, large and senior dogs. For questions, the county Recreation Department is at (850) 892-8700.</p><p>South Walton also has more than 200 miles of nature trails across four state parks and the Point Washington State Forest. Pet rules vary by park and by area, so check the park's rules before you go, and bring a leash.</p><h2>Dog-friendly patios</h2><p>Visit South Walton names <strong>Bud &amp; Alley's</strong>, <strong>The Bay</strong> and <strong>The Perfect Pig</strong> as restaurants whose patios typically welcome dogs. Policies change, so call ahead before you go.</p><h2>Pet shops and dog washes</h2><p><strong>Bow Wow Meow Pet Company</strong> in Seagrove has self-service dog washing stations, handy after a sandy, salty day. <strong>Furry Fanatics</strong> in Santa Rosa Beach offers grooming and daycare through partners, useful if you want a day at the beach without the dog.</p><h2>Tips for a happy beach trip with a dog</h2><ul><li>Pavement and parking lots get hot fast in summer; walk early and late.</li><li>Pack water and a bowl for outings.</li><li>Bring your dog's vaccination records in case you need daycare or a groomer.</li><li>Plan beach time in shifts so someone is always with the dog, or book daycare for a beach day.</li></ul><h2>Heading to the mountains instead?</h2><p>Both of our Smoky Mountain cabins welcome dogs with approval: <a href="/preview-a/stays/bear-haven-smoky-mountain-cabin-wears-valley/">Bear Haven</a> and <a href="/preview-a/stays/elk-lodge-wears-valley-cabin-sleeps-10/">Elk Lodge</a>, both in Wears Valley.</p>
 <h2>Where to stay</h2><a class="stay" href="/preview-a/stays/amalfi-coast-miramar-beach-gulf-front-condo/"><img src="/img/amalfi-1.jpg" alt="" loading="lazy"><div><h4>Amalfi Coast Resort Condo</h4><p>Gulf-front, 4th floor, steps to the sand. Sleeps 6.</p></div></a><a class="stay" href="/preview-a/stays/ariel-dunes-seascape-resort-condo-miramar-beach/"><img src="/img/ariel-1.jpg" alt="" loading="lazy"><div><h4>Ariel Dunes at Seascape Resort</h4><p>Gulf views at Seascape Resort: pools, pickleball, golf. Sleeps 6.</p></div></a><a class="stay" href="/preview-a/stays/maravilla-dog-friendly-gulf-view-condo-miramar-beach/"><img src="/img/maravilla-1.jpg" alt="" loading="lazy"><div><h4>Maravilla Gulf-View Condo</h4><p>Dog-friendly, big Gulf-view balcony, hot tub. Sleeps 6.</p></div></a><h2>Sources</h2><ul><li><a href="https://www.visitsouthwalton.com/blog/pet-friendly-south-walton-fun-furry-friends/" rel="nofollow">Visit South Walton: Pet-friendly South Walton</a></li><li><a href="http://www.mywaltonfl.gov/Facilities/Facility/Details/Walton-County-Dog-Park-aka-Alaqua-Unleas-82" rel="nofollow">Walton County: Walton County Dog Park (Alaqua Unleashed)</a></li></ul></div></section></main><section class="sec band" id="signup"><div class="wrap"><p class="eyebrow" style="color:#f5d77a">Guest list</p><h2 class="big">Join our guest list</h2>
 <p>Last-minute openings and returning-guest offers at the beach and in the Smokies, a few times a year.</p>
 <div class="form"><form class="sform" data-signup><input type="text" name="firstName" placeholder="First name" required autocomplete="given-name" maxlength="40"><input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0"><input type="email" name="email" placeholder="Your email address" required autocomplete="email"><button class="btn" type="submit">Join the list</button></form><p class="fine">Website bookings are already 15% off the nightly rate, applied automatically.</p></div>
-<div class="done" style="display:none"><p class="code" style="font-size:22px">You're on the list. Thanks!</p><p class="fine">Your 15% website discount is applied automatically at checkout. <a href="https://www.greatplacevacations.com/" style="color:#f5d77a">Check dates</a></p></div></div></section>
+<div class="done" style="display:none"><p class="code" style="font-size:22px">You're on the list. Thanks!</p><p class="fine">Your 15% website discount is applied automatically at checkout. <a href="/preview-a/book/" style="color:#f5d77a">Check dates</a></p></div></div></section>
 <style>.band.ok .form{display:none}.band.ok .done{display:block!important}</style><footer><div class="wrap cols"><div><h4>Great Place Vacations</h4><p>Family-owned beach condos in Miramar Beach, Florida and cabins in Wears Valley, in the Smoky Mountains of Tennessee.</p>
-<p><a class="btn" href="https://www.greatplacevacations.com/">Check availability</a></p><p><a href="mailto:stay@greatplacevacations.com">stay@greatplacevacations.com</a></p></div><div><h4>Our homes</h4><ul><li><a href="/preview-a/stays/amalfi-coast-miramar-beach-gulf-front-condo/">Amalfi Coast Resort Condo</a></li><li><a href="/preview-a/stays/ariel-dunes-seascape-resort-condo-miramar-beach/">Ariel Dunes at Seascape Resort</a></li><li><a href="/preview-a/stays/maravilla-dog-friendly-gulf-view-condo-miramar-beach/">Maravilla Gulf-View Condo</a></li><li><a href="/preview-a/stays/bear-haven-smoky-mountain-cabin-wears-valley/">Bear Haven Cabin</a></li><li><a href="/preview-a/stays/elk-lodge-wears-valley-cabin-sleeps-10/">Elk Lodge Cabin</a></li></ul></div><div><h4>Guides</h4><ul><li><a href="/preview-a/guides/dog-friendly-miramar-beach/">Dog-Friendly Miramar Beach</a></li><li><a href="/preview-a/guides/snowbird-winter-miramar-beach/">Snowbird Guide to Miramar Beach</a></li><li><a href="/preview-a/#faq">Guest FAQ</a></li></ul></div></div>
+<p><a class="btn" href="/preview-a/book/">Check availability</a></p><p><a href="mailto:stay@greatplacevacations.com">stay@greatplacevacations.com</a></p></div><div><h4>Our homes</h4><ul><li><a href="/preview-a/stays/amalfi-coast-miramar-beach-gulf-front-condo/">Amalfi Coast Resort Condo</a></li><li><a href="/preview-a/stays/ariel-dunes-seascape-resort-condo-miramar-beach/">Ariel Dunes at Seascape Resort</a></li><li><a href="/preview-a/stays/maravilla-dog-friendly-gulf-view-condo-miramar-beach/">Maravilla Gulf-View Condo</a></li><li><a href="/preview-a/stays/bear-haven-smoky-mountain-cabin-wears-valley/">Bear Haven Cabin</a></li><li><a href="/preview-a/stays/elk-lodge-wears-valley-cabin-sleeps-10/">Elk Lodge Cabin</a></li></ul></div><div><h4>Guides</h4><ul><li><a href="/preview-a/guides/dog-friendly-miramar-beach/">Dog-Friendly Miramar Beach</a></li><li><a href="/preview-a/guides/snowbird-winter-miramar-beach/">Snowbird Guide to Miramar Beach</a></li><li><a href="/preview-a/#faq">Guest FAQ</a></li></ul></div></div>
 <div class="wrap" style="margin-top:26px;font-size:13px;opacity:.7">© 2026 Great Place Vacations · Bookings and payments are handled on greatplacevacations.com</div></footer><div class="pop" role="dialog" aria-label="Join our guest list"><div class="card"><button class="x" aria-label="Close">×</button><div class="img"></div><div class="bd">
 <div class="form"><p class="eyebrow">Book direct · 15% off</p><h3>Join our guest list</h3><p>Be first to hear about last-minute openings and returning-guest offers. And remember: every stay booked on our website is already 15% off. No spam, unsubscribe anytime.</p>
 <form data-signup><input type="text" name="firstName" placeholder="First name" required autocomplete="given-name" maxlength="40"><input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0"><input type="email" name="email" placeholder="Your email address" required autocomplete="email"><button class="btn" type="submit">Join the list</button></form></div>
-<div class="done"><p class="eyebrow">You're on the list!</p><h3>Thanks for joining</h3><p>We'll send openings and offers now and then. Your 15% website discount is applied automatically, no code needed.</p><p style="margin-top:16px"><a class="btn" href="https://www.greatplacevacations.com/">Check dates &amp; prices</a></p></div>
+<div class="done"><p class="eyebrow">You're on the list!</p><h3>Thanks for joining</h3><p>We'll send openings and offers now and then. Your 15% website discount is applied automatically, no code needed.</p><p style="margin-top:16px"><a class="btn" href="/preview-a/book/">Check dates &amp; prices</a></p></div>
 </div></div></div><button class="tab" data-open-pop><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="13" rx="1"/><path d="M12 8v13M3 12h18M12 8S10 3 7.5 4 9 8 12 8zm0 0s2-5 4.5-4S15 8 12 8z"/></svg> 15% off direct · Guest list</button>
 <div class="lb"><button class="x" aria-label="Close">×</button><button class="p" aria-label="Previous">‹</button><img alt=""><button class="n" aria-label="Next">›</button><div class="c"></div></div>
 <script>
@@ -148,8 +196,9 @@ function q(form){var d={},p=[];new FormData(form).forEach(function(v,k){d[k]=v})
 document.querySelectorAll('form[data-search]').forEach(function(f){
  var ci=f.querySelector('[name=checkIn]'),co=f.querySelector('[name=checkOut]');var t=new Date().toISOString().slice(0,10);ci.min=t;co.min=t;
  ci.addEventListener('change',function(){if(ci.value){var n=new Date(ci.value);n.setDate(n.getDate()+1);co.min=n.toISOString().slice(0,10);if(!co.value||co.value<=ci.value)co.value=co.min}});
- f.addEventListener('submit',function(e){e.preventDefault();var r=q(f);var base=r.d.home?BOOK+r.d.home:MAIN+'en/properties';
-  if(typeof gtag==='function')gtag('event','search_dates',{home:r.d.home||'all'});location.href=base+(r.p.length?'?'+r.p.join('&'):'');});
+ f.addEventListener('submit',function(e){e.preventDefault();var r=q(f),p=[];if(r.d.checkIn&&r.d.checkOut)p.push('checkIn='+r.d.checkIn,'checkOut='+r.d.checkOut);if(r.d.guests)p.push('guests='+r.d.guests);
+  if(typeof gtag==='function')gtag('event','search_dates',{home:r.d.home||'all'});
+  location.href=(r.d.home&&HOMES[r.d.home]?HOMES[r.d.home].path:BOOKPAGE)+(p.length?'?'+p.join('&'):'')+(r.d.home?'#book':'');});
 });
 // lightbox
 var imgs=[].slice.call(document.querySelectorAll('.gal img')),lb=document.querySelector('.lb'),i=0;
@@ -171,5 +220,108 @@ document.querySelectorAll('[data-open-pop]').forEach(function(b){b.onclick=open}
 var st=null;try{st=localStorage.getItem(KEY)}catch(e){}
 var recent=st&&st.indexOf('closed:')===0&&(Date.now()-+st.split(':')[1])<7*864e5;
 if(st==='joined')done(); else if(!recent) setTimeout(open,12000);
+
+// ---------- live availability + nightly prices (data/cal.json, refreshed from Guesty) ----------
+var HOMES={"amalfi": {"id": "69796feed28f8f002dd4bb28", "max": 6, "path": "/preview-a/stays/amalfi-coast-miramar-beach-gulf-front-condo/", "name": "Amalfi Coast Resort Condo"}, "ariel": {"id": "69796ff9d28f8f002dd4be0c", "max": 6, "path": "/preview-a/stays/ariel-dunes-seascape-resort-condo-miramar-beach/", "name": "Ariel Dunes at Seascape Resort"}, "maravilla": {"id": "6aef4be664f21d00129b4e49", "max": 6, "path": "/preview-a/stays/maravilla-dog-friendly-gulf-view-condo-miramar-beach/", "name": "Maravilla Gulf-View Condo"}, "bear": {"id": "69797001160655002d3dbfd2", "max": 6, "path": "/preview-a/stays/bear-haven-smoky-mountain-cabin-wears-valley/", "name": "Bear Haven Cabin"}, "elk": {"id": "6979700841b012002cb836a2", "max": 10, "path": "/preview-a/stays/elk-lodge-wears-valley-cabin-sleeps-10/", "name": "Elk Lodge Cabin"}},CALURL="/data/cal.json",BOOKPAGE="/preview-a/book/",CAL=null,cbs=[];
+function loadCal(cb){if(CAL!==null)return cb(CAL);cbs.push(cb);if(cbs.length>1)return;
+ fetch(CALURL,{cache:'no-cache'}).then(function(r){return r.json()}).then(function(d){CAL=d;today0()}).catch(function(){CAL=false}).then(function(){cbs.forEach(function(f){f(CAL)})})}
+function ut(s){return Date.parse(s+'T00:00:00Z')}function iso(t){return new Date(t).toISOString().slice(0,10)}
+function idx(s){return Math.round((ut(s)-ut(CAL.start))/864e5)}
+function nt(k,i){var r=CAL.homes[k];return(r&&i>=0&&i<r.length)?r[i]:[0,0]}
+function pr(p){return Math.round(p*(1-CAL.discount))}
+function money(v){return '$'+Math.round(v).toLocaleString('en-US')}
+function fmt(s,y){return new Date(ut(s)).toLocaleDateString('en-US',y?{month:'short',day:'numeric',year:'numeric',timeZone:'UTC'}:{month:'short',day:'numeric',timeZone:'UTC'})}
+var T0=0;function today0(){var n=new Date();T0=Math.max(0,idx(n.getFullYear()+'-'+('0'+(n.getMonth()+1)).slice(-2)+'-'+('0'+n.getDate()).slice(-2)))}
+function stay(k,ci,co){var a=idx(ci),b=idx(co),t=0;if(b<=a||a<T0)return{ok:false};if(nt(k,a)[1]&1)return{ok:false,n:b-a};
+ for(var i=a;i<b;i++){var x=nt(k,i);if(!x[0])return{ok:false,n:b-a};t+=x[0]}if(nt(k,b)[1]&2)return{ok:false,n:b-a};return{ok:true,n:b-a,total:t*(1-CAL.discount)}}
+function fromPrice(k){var r=CAL.homes[k],m=0;for(var i=T0;i<Math.min(r.length,120);i++){if(r[i][0]&&(!m||r[i][0]<m))m=r[i][0]}return m?pr(m):0}
+function qs(n){return new URLSearchParams(location.search).get(n)}
+function guestyUrl(k,ci,co,g){return BOOK+HOMES[k].id+'?minOccupancy='+g+'&checkIn='+ci+'&checkOut='+co+'&adults='+g}
+document.querySelectorAll('[data-from]').forEach(function(el){loadCal(function(d){if(d){var v=fromPrice(el.dataset.from);if(v)el.innerHTML='From <b>'+money(v)+'</b> / night on our website'}})});
+// booking calendar on a home page
+document.querySelectorAll('[data-cal]').forEach(function(box){
+ var k=box.dataset.cal,H=HOMES[k],st={ci:null,co:null,off:0},calEl=box.querySelector('.cal'),sum=box.querySelector('.sumbox'),gs=sum.querySelector('select');
+ gs.value=Math.min(+(qs('guests')||2),H.max);
+ loadCal(function(d){
+  if(!d){calEl.innerHTML='<p>The live calendar is not loading right now.</p><a class="btn" href="'+BOOK+H.id+'">Check dates on our secure booking page</a>';return}
+  var ci=qs('checkIn'),co=qs('checkOut');
+  if(ci&&co&&idx(ci)>=0&&stay(k,ci,co).ok){st.ci=ci;st.co=co;var a=new Date(ut(d.start)),b=new Date(ut(ci));st.off=(b.getUTCFullYear()-a.getUTCFullYear())*12+b.getUTCMonth()-a.getUTCMonth();if(st.off>0&&innerWidth>860)st.off--}
+  else if(ci&&idx(ci)>=0&&nt(k,idx(ci))[0]){st.ci=ci}
+  if(!st.ci){var r0=CAL.homes[k],f=-1;for(var j=T0;j<r0.length;j++){if(canIn(j)){f=j;break}}if(f>0){var a0=new Date(ut(d.start)),b0=new Date(ut(d.start)+f*864e5);st.off=(b0.getUTCFullYear()-a0.getUTCFullYear())*12+b0.getUTCMonth()-a0.getUTCMonth()}}
+  draw();upd();
+ });
+ function canIn(i){var x=nt(k,i);return i>=T0&&x[0]>0&&!(x[1]&1)}
+ function draw(){
+  var two=innerWidth>860,s0=new Date(ut(CAL.start)),last=CAL.homes[k].length-1,maxOff=0,h='';
+  var e=new Date(ut(CAL.start)+last*864e5);maxOff=(e.getUTCFullYear()-s0.getUTCFullYear())*12+e.getUTCMonth()-s0.getUTCMonth()-(two?1:0);
+  if(st.off>maxOff)st.off=Math.max(0,maxOff);
+  for(var m=0;m<(two?2:1);m++){
+   var y=s0.getUTCFullYear(),mo=s0.getUTCMonth()+st.off+m;y+=Math.floor(mo/12);mo=mo%12;
+   var first=new Date(Date.UTC(y,mo,1)),dim=new Date(Date.UTC(y,mo+1,0)).getUTCDate(),g='';
+   ['Su','Mo','Tu','We','Th','Fr','Sa'].forEach(function(w){g+='<div class="wd">'+w+'</div>'});
+   for(var b=0;b<first.getUTCDay();b++)g+='<div></div>';
+   for(var dd=1;dd<=dim;dd++){var s=iso(Date.UTC(y,mo,dd)),i=idx(s),x=nt(k,i),cls='',en=false,lab=x[0]?'<small>'+money(pr(x[0]))+'</small>':'<small>&nbsp;</small>';
+    if(i>=0&&i<=last){
+     if(st.ci&&!st.co&&i>idx(st.ci)){if(stay(k,st.ci,s).ok){en=true;cls+=' co'}else if(canIn(i))en=true}
+     else en=canIn(i);
+     if(s===st.ci||s===st.co){cls+=' sel';en=true}
+     if(st.ci&&st.co&&s>st.ci&&s<st.co)cls+=' rng';
+    }
+    g+='<button type="button" class="d'+cls+'" data-d="'+s+'"'+(en?'':' disabled')+' aria-label="'+fmt(s,1)+(x[0]?' '+money(pr(x[0]))+' per night':' not available')+'">'+dd+(en||cls?lab:'<small>&nbsp;</small>')+'</button>'}
+   h+='<div class="mo"><h4>'+first.toLocaleDateString('en-US',{month:'long',year:'numeric',timeZone:'UTC'})+'</h4><div class="g7">'+g+'</div></div>'}
+  var tip=!st.ci?'Select your check-in date':(!st.co?'Now select your check-out date':fmt(st.ci)+' → '+fmt(st.co));
+  calEl.innerHTML='<div class="top"><button type="button" class="pv"'+(st.off<=0?' disabled':'')+' aria-label="Previous month">‹</button><span>'+tip+'</span><button type="button" class="nx"'+(st.off>=maxOff?' disabled':'')+' aria-label="Next month">›</button></div><div class="months">'+h+'</div>'+
+   '<div class="legend"><span><b style="color:inherit">$</b> = price per night with your 15% website discount</span><span><s>12</s> = booked</span><span>Updated '+new Date(CAL.updated).toLocaleString('en-US',{month:'short',day:'numeric',hour:'numeric',minute:'2-digit'})+'</span></div>';
+ }
+ calEl.addEventListener('click',function(e){var b=e.target.closest('button');if(!b||b.disabled)return;
+  if(b.classList.contains('pv')){st.off--;draw();return}if(b.classList.contains('nx')){st.off++;draw();return}
+  var s=b.dataset.d;if(!s)return;
+  if(st.ci&&!st.co&&s>st.ci&&stay(k,st.ci,s).ok){st.co=s;if(typeof gtag==='function')gtag('event','select_dates',{home:k})}
+  else{st.ci=s;st.co=null}
+  draw();upd();});
+ gs.addEventListener('change',upd);
+ sum.querySelector('.clear').addEventListener('click',function(){st.ci=st.co=null;draw();upd()});
+ addEventListener('resize',function(){if(CAL)draw()});
+ function upd(){var rows=sum.querySelector('.rows'),btn=sum.querySelector('.btn'),g=gs.value;
+  if(st.ci&&st.co){var r=stay(k,st.ci,st.co);
+   rows.innerHTML='<div class="row"><span>'+fmt(st.ci)+' → '+fmt(st.co,1)+'</span><span>'+r.n+' night'+(r.n>1?'s':'')+'</span></div>'+
+    '<div class="row"><span>Average per night</span><span>'+money(r.total/r.n)+'</span></div>'+
+    '<div class="row"><span>15% website discount</span><small>included</small></div>'+
+    '<div class="row tot"><span>Stay total</span><span>'+money(r.total)+'</span></div>';
+   btn.removeAttribute('aria-disabled');btn.href=guestyUrl(k,st.ci,st.co,g);btn.textContent='Reserve these dates';
+   sum.querySelector('.clear').style.display='';
+  }else{rows.innerHTML='<div class="row"><span>'+(st.ci?'Check-in '+fmt(st.ci,1)+'. Now pick check-out.':'Pick your dates on the calendar')+'</span><span></span></div>';
+   btn.setAttribute('aria-disabled','true');btn.removeAttribute('href');btn.textContent='Select dates to reserve';sum.querySelector('.clear').style.display=st.ci?'':'none'}}
+ upd();
+});
+// Book now page: all homes, filter by dates/guests/region
+var bk=document.querySelector('[data-bookpage]');
+if(bk){var bf=bk.querySelector('form'),cards=[].slice.call(bk.querySelectorAll('.bcard')),region='all';
+ ['checkIn','checkOut','guests'].forEach(function(n){var v=qs(n);if(v)bf.elements[n].value=v});
+ function render(){var ci=bf.elements.checkIn.value,co=bf.elements.checkOut.value,g=+bf.elements.guests.value,dates=ci&&co&&co>ci;
+  cards.forEach(function(c){var k=c.dataset.home,H=HOMES[k],pe=c.querySelector('.price'),av=c.querySelector('.avail'),a=c.querySelector('a.btn');
+   c.style.display=(region==='all'||c.dataset.region===region)?'':'none';
+   var link=H.path+'?'+(dates?'checkIn='+ci+'&checkOut='+co+'&':'')+'guests='+g+'#book';a.href=link;c.querySelector('h3 a').href=link;
+   if(!CAL){pe.innerHTML='';av.textContent='';a.textContent='See dates & book';return}
+   var from='From <b>'+money(fromPrice(k))+'</b> / night';
+   if(g>H.max){c.classList.add('off');av.className='avail no';av.textContent='Sleeps up to '+H.max+' guests';pe.innerHTML=from;a.textContent='See this home';return}
+   if(dates){var r=stay(k,ci,co);
+    if(r.ok){c.classList.remove('off');av.className='avail yes';av.textContent='✓ Available for your dates';pe.innerHTML='<b>'+money(r.total)+'</b> for '+r.n+' night'+(r.n>1?'s':'')+'<br><small>15% website discount included · cleaning fee &amp; taxes at checkout</small>';a.textContent='Select this home'}
+    else{c.classList.add('off');av.className='avail no';av.textContent='Booked for these dates';pe.innerHTML=from;a.textContent='See open dates'}}
+   else{c.classList.remove('off');av.className='avail';av.textContent='';pe.innerHTML=from;a.textContent='Select & see calendar'}});
+ }
+ loadCal(render);
+ bf.addEventListener('submit',function(e){e.preventDefault();render();var p=new URLSearchParams(new FormData(bf));history.replaceState(null,'','?'+p.toString())});
+ bf.addEventListener('change',render);
+ bk.querySelectorAll('.filt button').forEach(function(b){b.onclick=function(){region=b.dataset.r;bk.querySelectorAll('.filt button').forEach(function(x){x.classList.toggle('on',x===b)});render()}});
+}
+// photo carousels on cards
+document.querySelectorAll('.car').forEach(function(c){var t=c.querySelector('.track'),n=t.children.length,ct=c.querySelector('.cnt');
+ function go(d){t.scrollBy({left:d*t.clientWidth})}c.querySelector('.p').onclick=function(e){e.preventDefault();go(-1)};c.querySelector('.n').onclick=function(e){e.preventDefault();go(1)};
+ t.addEventListener('scroll',function(){if(ct)ct.textContent=(Math.round(t.scrollLeft/t.clientWidth)+1)+' / '+n})});
+// hero slideshow
+document.querySelectorAll('.slides').forEach(function(s){var im=s.querySelectorAll('img'),i=0;if(im.length<2||matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+ setInterval(function(){im[i].classList.remove('on');i=(i+1)%im.length;im[i].classList.add('on')},5500)});
+
 })();
 </script></body></html>
